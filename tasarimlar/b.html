@@ -14,7 +14,7 @@ a{color:#C9A24B;text-decoration:none}
 header{position:fixed;top:0;left:0;right:0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:12px 4vw;background:linear-gradient(#14100cf2,#14100c00)}
 header .marka{color:#C9A24B;font-size:17px} header nav a{margin-left:22px;color:#F3EAD7;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
 .kapak{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:90px 20px 40px}
-.kapak>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center;animation:yaklas 24s ease-out forwards}
+.kapak>picture{display:contents} .kapak>picture>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;animation:yaklas 24s ease-out forwards}
 @keyframes yaklas{to{transform:scale(1.09)}}
 .kapak:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,#14100c55,#14100cb3 85%),linear-gradient(transparent 70%,#14100c)}
 .kapak div{position:relative;z-index:1;max-width:760px} h1{font-size:clamp(36px,7vw,78px);color:#F3EAD7}
@@ -30,22 +30,23 @@ h2{font-size:clamp(25px,4vw,38px);text-align:center}
 footer{text-align:center;padding:40px 20px;border-top:1px solid #C9A24B44} footer a{margin:0 10px}
 .belir{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s} .belir.gor{opacity:1;transform:none}
 @media(max-width:760px){.galeri{grid-template-columns:repeat(2,1fr);gap:8px} .gel{grid-template-columns:1fr} header nav a:not(:last-child){display:none}}
-@media(prefers-reduced-motion:reduce){.kapak>img{animation:none} .belir{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.kapak>picture{display:contents} .kapak>picture>img{animation:none} .belir{opacity:1;transform:none;transition:none}}
+@media(max-width:760px){.kapak{align-items:flex-end;padding-bottom:28px} .kapak div>img{display:none} .kapak:after{background:linear-gradient(#14100c00 45%,#14100ccc 66%,#14100c)} .kapak h1{font-size:34px} .kapak .italik{font-size:1.15em;margin:10px 0 14px!important}}
 :root{--k:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 125' preserveAspectRatio='none'%3E%3Cpath d='M0 125V50C0 25 20 15 36 10C44 7.5 49 5 50 0C51 5 56 7.5 64 10C80 15 100 25 100 50V125Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 header{background:#F6EEDCf5;border-bottom:1px solid #B08A3A66} header nav a{color:#4a1d1a} header>img{background:#3b1412;border-radius:50%;padding:2px}
 body{background:#F6EEDC;color:#33231a} h1,h2,h3{color:#5a1f1c} a{color:#7a2a22}
 .kapak{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;padding:120px 6vw 60px;background:#F6EEDC}
 .kapak:after{display:none}
-.kapak>img{position:static;order:2;width:100%;max-width:520px;height:auto;aspect-ratio:4/5;margin:auto;animation:none;object-position:72% 60%;
+.kapak>picture>img{position:static;order:2;width:100%;max-width:520px;height:auto;aspect-ratio:4/5;margin:auto;animation:none;object-position:72% 60%;
 -webkit-mask:var(--k);mask:var(--k)}
 .kapak h1{color:#5a1f1c} .kapak .italik{color:#33231a} .kapak div>img{display:none}
 .dugme{border-color:#5a1f1c;color:#5a1f1c} .dugme.dolu{background:#5a1f1c;color:#F6EEDC}
 .parsomen{background:#5a1f1c;color:#F6EEDC} .parsomen h2{color:#F6EEDC} .parsomen .sus{color:#D9B66A}
 .no{color:#a37b2c} .sus{color:#a37b2c} footer{background:#3b1412;color:#F6EEDC} footer a{color:#D9B66A}
-@media(max-width:760px){.kapak{grid-template-columns:1fr;padding-top:100px} .kapak>img{order:0}}
+@media(max-width:760px){.kapak{grid-template-columns:1fr;padding-top:100px} .kapak>picture>img{order:0}}
 </style><noscript><style>.belir{opacity:1;transform:none}</style></noscript></head><body>
 <header><img src="../img/logo.png" alt="By Kuzu Çiftliği" style="width:66px"><nav><a href="#usul">Usulümüz</a><a href="#galeri">Sofradan</a><a href="#gel">Adres</a><a href="../menu/index.html">Menü</a></nav></header>
-<section class="kapak"><img src="../img/kapak.jpg" alt="Odun ateşinde tandır"><div>
+<section class="kapak"><picture><source media="(max-width:760px)" srcset="../img/kapak_t.jpg"><img src="../img/kapak.jpg" alt="Fırında kuzu tandır"></picture><div>
 <img src="../img/logo.png" alt="By Kuzu Çiftliği" style="width:min(260px,52vw);margin:0 auto 6px"><p class="sus" style="font-size:16px">ODUN ATEŞİNDE</p><h1>Külün sıcağında<br>asırlık lezzet</h1>
 <p class="italik" style="margin:18px 0 26px">Altı kül dolu özel fırınlarda pişen eşsiz kuzu tandır.</p>
 <a class="dugme dolu" href="../menu/index.html">Sofranı kur</a><a class="dugme" href="tel:+905375449112">Yer ayırt</a></div></section>
