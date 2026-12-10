@@ -14,7 +14,7 @@ a{color:#C9A24B;text-decoration:none}
 header{position:fixed;top:0;left:0;right:0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:12px 4vw;background:linear-gradient(#14100cf2,#14100c00)}
 header .marka{color:#C9A24B;font-size:17px} header nav a{margin-left:22px;color:#F3EAD7;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
 .kapak{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:90px 20px 40px}
-.kapak>picture{display:contents} .kapak>picture>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;animation:yaklas 24s ease-out forwards}
+.kapak source{display:none} .kapak>picture{display:contents} .kapak>picture>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;animation:yaklas 24s ease-out forwards}
 @keyframes yaklas{to{transform:scale(1.09)}}
 .kapak:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,#14100c55,#14100cb3 85%),linear-gradient(transparent 70%,#14100c)}
 .kapak div{position:relative;z-index:1;max-width:760px} h1{font-size:clamp(36px,7vw,78px);color:#F3EAD7}
